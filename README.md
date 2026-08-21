@@ -1,5 +1,7 @@
 # UAMCoord
 
+![UAMCoord city-scale eVTOL simulation](assets/uamcoord-simulation.png)
+
 UAMCoord is a lightweight, minute-resolution discrete-event simulator for
 coordinated urban air mobility (UAM) operations. It models passenger demand,
 route queues, vertiport operations, eVTOL dispatch, flight, battery use,
@@ -21,17 +23,7 @@ This repository is the simulation-focused public release. It includes:
 Training code, model checkpoints, experiment logs, TensorBoard files, large
 datasets, and paper-specific analysis artifacts are intentionally excluded.
 
-## Simulation flow
-
-```mermaid
-flowchart LR
-    D[Passenger demand] --> Q[OD queues at vertiports]
-    Q --> P[Dispatch policy]
-    P --> E[eVTOL flight and energy state]
-    E --> C[Arrival and charging]
-    C --> P
-    E --> M[Service and waiting metrics]
-```
+## Simulation model
 
 One call to `Scenario.step(action)` advances the clock by one minute. An action
 maps each origin vertiport to a destination list, one destination per currently
