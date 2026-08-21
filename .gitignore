@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+.env
+.DS_Store
+.idea/
+.vscode/
+
+# Generated simulation artifacts
+outputs/
+logs/
+*.log
+*.gif
+*.mp4
+
+# Research/training artifacts are intentionally outside this release
+models/
+checkpoints/
+wandb/
+runs/
+tensorboard/
+*.zip
+*.pkl
+*.pt
+*.pth
